@@ -159,14 +159,14 @@ local settings: OmniWMSettings = {
         raiseOnMouseFocus = false,
     },
     gaps = {
-        fullscreenUsesOuterGaps = false,
+        fullscreenUsesOuterGaps = true,
         outer = {
-            bottom = 0,
-            left = 0,
-            right = 0,
-            top = 0,
+            bottom = 6,
+            left = 12,
+            right = 12,
+            top = 42,
         },
-        size = 16,
+        size = 17,
     },
     general = {
         animationSpeed = 1,
