@@ -8,9 +8,7 @@ return {
                 inactiveIconOpacity = 0.4,
                 transparentBackground = true,
             },
-            center = {
-                "active-window",
-            },
+            center = {},
             leading = {
                 "apple-menu",
                 "app-menu",
@@ -19,7 +17,6 @@ return {
                 "scratchpads",
             },
             trailing = {
-                "media",
                 "volume",
                 "wifi",
                 "battery-details",
